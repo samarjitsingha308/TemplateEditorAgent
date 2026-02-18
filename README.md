@@ -47,8 +47,28 @@ python structured_extractor.py --schema schema.json --summary "Project Name: Apo
 python structured_extractor.py --schema schema.json --summary-file kickoff_summary.txt --pretty
 ```
 
+## Web UI
+
+Run a lightweight browser UI:
+
+```bash
+python3 structured_extractor_ui.py --host 127.0.0.1 --port 8000
+```
+
+Then open:
+
+```text
+http://127.0.0.1:8000
+```
+
+UI features:
+- paste/upload schema template JSON
+- paste/upload kickoff summary text
+- extract JSON using the strict extraction engine
+- copy or download extracted output
+
 ## Testing
 
 ```bash
-python -m unittest -v
+python3 -m unittest -v
 ```
